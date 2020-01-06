@@ -2,7 +2,7 @@ Welcome to the Full-Stack-Project wiki!
 
 # Youtube Clone Design Documents
 
-[Youtube Clone](youtube.com), hosted on Heroku
+[Youtube Clone](https://github.com/guw005/Full-Stack-Project/wiki), hosted on Heroku
 * [Schema](https://github.com/guw005/Full-Stack-Project/wiki/schema)
 * [Frontend routes and components](https://github.com/guw005/Full-Stack-Project/wiki/frontend-Routes)
 * [Brontend Routes](https://github.com/guw005/Full-Stack-Project/wiki/backend-routes)
