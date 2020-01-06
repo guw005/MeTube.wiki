@@ -2,7 +2,7 @@ Welcome to the Full-Stack-Project wiki!
 
 # Metube Clone Design Documents
 
-[Youtube Clone](https://github.com/guw005/Full-Stack-Project/wiki), hosted on Heroku
+[Metube Clone](https://github.com/guw005/Full-Stack-Project/wiki), hosted on Heroku
 * [MVP List](https://github.com/guw005/Full-Stack-Project/wiki/MVP-list)
 * [Schema](https://github.com/guw005/Full-Stack-Project/wiki/schema)
 * [Sample state](https://github.com/guw005/Full-Stack-Project/wiki/sample-state)
