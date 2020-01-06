@@ -26,7 +26,7 @@
 * index on author_id
 * index on title
 
-## `comment`
+## `comments`
 **column name** | **data type** | **details**
 --- | --- | ---
 `id` | integer | not null, primary key
@@ -68,7 +68,7 @@
 * index on user_id references users
 * index on video_id references videos
 
-## `subscribe`
+## `subscribes`
 **column name** | **data type** | **details**
 --- | --- | ---
 `id` | integer | not null, primary key
