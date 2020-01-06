@@ -5,14 +5,12 @@
 `id` | integer | not null, primary key
 `username` | string | not null, indexed, unique
 `email` | string | not null, indexed, unique
-`subscriber_id` | integer | not null, indexed, foreign key
 `password_digest` | string | not null
 `session_token` | string | not null, indexed, unique
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 * index on username, unique: true
 * index on email, unique: true
-* index on subscriber, unique: true
 * index on session_token, unique: true
 
 ## `videos`
@@ -76,3 +74,14 @@
 `updated_at` | datetime | not null
 * index on user_id references users
 * index on video_id references videos
+
+## `subscribe`
+**column name** | **data type** | **details**
+--- | --- | ---
+`id` | integer | not null, primary key
+`channel_id` | integer | not null, indexed, foreign key
+`subscriber_id` | integer | not null, indexed, foreign key
+`created_at` | datetime | not null
+`updated_at` | datetime | not null
+* index on channel_id references users
+* index on subscriber_id references videos
