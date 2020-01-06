@@ -33,36 +33,29 @@
 `content` | string | not null
 `user_id` | integer | not null, indexed, foreign key
 `video_id` | integer | not null, indexed, foreign key
+`parent_comment_id` | integer | not null, indexed, foreign key
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 * index on user_id references users
 * index on video_id references videos
+* index on parent_comment_id references comments
 * index on user_id
 * index on video
+* index on parent_comment_id
 
-## `video likes`
+## `likes`
 **column name** | **data type** | **details**
 --- | --- | ---
 `id` | integer | not null, primary key
 `user_id` | integer | not null, indexed, foreign key
-`video_id` | integer | not null, indexed, foreign key
+`likable_id` | integer | not null, indexed, foreign key
+`likable_type` | string | not null
+`is_like` | boolean | not null
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 * index on user_id references users
-* index on video_id references videos
-* index on [:video_id, :user_id], unique: true
-
-## `comment likes`
-**column name** | **data type** | **details**
---- | --- | ---
-`id` | integer | not null, primary key
-`user_id` | integer | not null, indexed, foreign key
-`comment_id` | integer | not null, indexed, foreign key
-`created_at` | datetime | not null
-`updated_at` | datetime | not null
-* index on user_id references users
-* index on comment_id references comments
-* index on [:comment_id, :user_id], unique: true
+* index on likable_id references videos or comments
+* index on [:user_id, :likable_id, :likable_type], unique: true
 
 ## `views`
 **column name** | **data type** | **details**
