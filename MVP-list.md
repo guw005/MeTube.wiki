@@ -1,5 +1,5 @@
 # MVP List
-Youtube clone, a youtube clone, is a platform that allows users to upload videos that can be viewed, liked and commented.
+Metube clone, a youtube clone, is a platform that allows users to upload videos that can be viewed, liked and commented.
 
 ### 1. Hosting on Heroku (01/06/2020)
 ### 2. New user creation, login, and guest/demo login(01/07/2020, ? days)
