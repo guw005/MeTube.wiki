@@ -26,6 +26,6 @@
 * `POST /api/comments/:comment_id/likes` - like a comment
 * `DELETE /api/comments/:comment_id/likes` - unlike a comment
 ### `subscribes`
-* `GET /api/users/:users_id/subscribes` - return all subscribers of a channel
+* `GET /api/users/:users_id/subscribes` - return all all the channels the user subscribed
 * `POST /api/users/:users_id/subscribes` - subscribe a channel
 * `DELETE /api/subscribes/:id` - unsubscribe a channel
