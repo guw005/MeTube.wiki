@@ -54,7 +54,7 @@
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 * index on user_id references users
-* index on likable_id references videos or comments
+* index on likable_id references videos or comments based on likable_type
 * index on [:user_id, :likable_id, :likable_type], unique: true
 
 ## `views`
