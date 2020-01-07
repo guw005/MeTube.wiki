@@ -16,11 +16,9 @@ The following routes, defined in App, will render components between NavBar and 
 * /users/:user_id
   * VideoIndex
     * VideoIndexItem
-  * SubscriberIndex
   * ChannelIndex
 * /videos/:video_id
   * VideoShow
-    * LikeIndex
     * CommentIndex
 * /videos/:video_id/edit
   * VideoForm
