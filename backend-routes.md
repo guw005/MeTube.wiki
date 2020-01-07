@@ -3,7 +3,6 @@
 * `GET / StaticPagesController#root`
 ## API Endpoints
 ### `users`
-* `GET /api/users` - returns the user information
 * `GET /api/users/:id` - returns the single user information
 * `POST /api/users` - create a new user
 ### `session`
