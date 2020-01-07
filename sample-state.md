@@ -7,11 +7,9 @@
             description: '...',
             authorId: 1,
             url: '...',
-            viewerIds:[1, 2],
-            likeCounts: {
-              likes: 1,
-              dislikes: 1
-            }
+            viewerCount:2,
+            likeCount: 1,
+            dislikeCount: 1
           },
           2: {
             id: 2,
@@ -20,10 +18,8 @@
             authorId: 2,
             url: '...',
             viewerIds:[1, 2],
-            likeCounts: {
-              likes: 1,
-              dislikes: 1
-            }
+            likeCount: 1,
+            dislikeCount: 1
           }
         }，
         users: {
@@ -49,10 +45,8 @@
            videoId: 2,
            body: '...',
            parentCommentId: null,
-           likeCounts: {
-             likes: 1,
-             dislikes: 1,
-           }
+           likeCount: 1,
+           dislikeCount: 1
           },
           2: {
            id: 2,
@@ -60,10 +54,8 @@
            videoId: 1,
            body: '...',
            parentCommentId: null,
-           likeCounts: {
-             likes: 1,
-             dislikes: 1,
-           }
+           likeCount: 1,
+           dislikeCount: 1
           }
         },
         videoLikes: {
@@ -105,5 +97,5 @@
         videoForm: ["Video title cannot be blank"],
         commentForm: ["Comment body cannot be blank"]
       },
-      session: { currentUserId: 1}
+      session: { currentUserId: 1 }
     }
