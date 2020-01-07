@@ -4,6 +4,7 @@
 ## API Endpoints
 ### `users`
 * `GET /api/users` - returns the user information
+* `GET /api/users/:id` - returns the single user information
 * `POST /api/users` - create a new user
 ### `session`
 * `POST /api/sessoin` - log in
@@ -16,7 +17,7 @@
 * `DELETE /api/videos/:id` - delete a video
 ### `comments`
 * `GET /api/videos/:video_id/comments` - return all the comments of a particular video
-* `POST /api/videos/:video_id/comments` - leave a comment under a video if logged in
+* `POST /api/comments` - leave a comment under a video if logged in
 * `PATCH /api/comments/:id` - edit a user's comment if logged in
 * `DELETE /api/comments/:id` - delete a user's comment if logged in
 ### `video_likes`
@@ -28,4 +29,4 @@
 ### `subscribes`
 * `GET /api/users/:users_id/subscribes` - return all all the channels the user subscribed
 * `POST /api/users/:users_id/subscribes` - subscribe a channel
-* `DELETE /api/subscribes/:id` - unsubscribe a channel
+* `DELETE /api/users/:users_id/subscribes/:id` - unsubscribe a channel
