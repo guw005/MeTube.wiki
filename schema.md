@@ -4,7 +4,6 @@
 --- | --- | ---
 `id` | integer | not null, primary key
 `username` | string | not null, indexed, unique
-`email` | string | not null, indexed, unique
 `password_digest` | string | not null
 `session_token` | string | not null, indexed, unique
 `created_at` | datetime | not null
@@ -18,7 +17,7 @@
 --- | --- | ---
 `id` | integer | not null, primary key
 `title` | string | not null, indexed
-`description` | string | not null
+`description` | string | 
 `author_id` | integer | not null, indexed, foreign key
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
@@ -30,10 +29,10 @@
 **column name** | **data type** | **details**
 --- | --- | ---
 `id` | integer | not null, primary key
-`content` | string | not null
+`content` | text | not null
 `user_id` | integer | not null, indexed, foreign key
 `video_id` | integer | not null, indexed, foreign key
-`parent_comment_id` | integer | not null, indexed, foreign key
+`parent_comment_id` | integer | indexed, foreign key
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 * index on user_id references users
@@ -77,4 +76,4 @@
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 * index on channel_id references users
-* index on subscriber_id references videos
+* index on subscriber_id references users
