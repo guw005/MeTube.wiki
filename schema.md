@@ -20,6 +20,7 @@
 `title` | string | not null, indexed
 `description` | string | 
 `author_id` | integer | not null, indexed, foreign key
+`view_counts` | integer | not null, default: 0
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 * index on author_id references users
